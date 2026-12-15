@@ -1,0 +1,51 @@
+{
+    "name": "php-io-extensions/openal",
+    "type": "php-ext",
+    "description": "1:1 PHP bindings of OpenAL Soft. Pointers are integer addresses.",
+    "keywords": [
+        "openal",
+        "openal-soft",
+        "audio",
+        "php-ext"
+    ],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Project Saturn Studios, LLC",
+            "email": "info@projectsaturnstudios.com"
+        }
+    ],
+    "require": {
+        "php": ">=8.4"
+    },
+    "require-dev": {
+        "pestphp/pest": "^4.0"
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-main": "0.11.x-dev"
+        }
+    },
+    "php-ext": {
+        "extension-name": "openal",
+        "priority": 30,
+        "support-zts": true,
+        "support-nts": true,
+        "os-families": [
+            "linux",
+            "darwin"
+        ],
+        "configure-options": [
+            {
+                "name": "with-openal",
+                "description": "Enable the OpenAL Soft bindings. A prefix may be given; otherwise pkg-config finds openal",
+                "needs-value": false
+            }
+        ]
+    }
+}

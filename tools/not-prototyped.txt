@@ -1,0 +1,11 @@
+alAuxiliaryEffectSlotPlaySOFT
+alAuxiliaryEffectSlotPlayvSOFT
+alAuxiliaryEffectSlotStopSOFT
+alAuxiliaryEffectSlotStopvSOFT
+alBufferStorageSOFT
+alFlushMappedBufferSOFT
+alGetInteger64SOFT
+alGetInteger64vSOFT
+alMapBufferSOFT
+alSourceQueueBufferLayersSOFT
+alUnmapBufferSOFT
